@@ -1,0 +1,14 @@
+name: "bilibili_up_monitor"
+description: "哔哩哔哩UP主视频监控助手 - 智能监控B站UP主新视频并推送通知"
+version: "2.0.0"
+author: "Custom"
+homepage: "https://github.com"
+tags:
+  - "bilibili"
+  - "monitor"
+  - "video"
+  - "notification"
+  - "up主"
+  - "智能推送"
+dependencies:
+  - "httpx>=0.24.0"
